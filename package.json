@@ -1,0 +1,33 @@
+{
+  "name": "aentix-tools-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Aentix — instant, browser-based online tools (converters, calculators, generators, formatters, CSV, PDF, color, text, SEO). Lets AI agents search the catalog and return tool URLs to open in the browser.",
+  "type": "module",
+  "bin": { "aentix-tools-mcp": "server.js" },
+  "main": "server.js",
+  "files": ["server.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "online-tools",
+    "browser-tools",
+    "converter",
+    "calculator",
+    "pdf",
+    "csv",
+    "color",
+    "formatter",
+    "productivity",
+    "ai-tools",
+    "aentix"
+  ],
+  "license": "MIT",
+  "homepage": "https://aentix.com",
+  "repository": { "type": "git", "url": "https://github.com/f9690/aentix-tools-mcp" }
+}
